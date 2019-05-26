@@ -142,8 +142,11 @@ typedef struct{ // imaginary!
 ```
 
 `audio` data is stored as 24bit integers, little-endian, 2s compliment.
+
 `cv` values are stored as 12bit integers, little-endian, 2s compliment. Note the LSB comes first, then you need to and the following byte with 0xF. Deserialize with `= (int16_t)(src[0]<<4 | ((src[1] & 0x0F)<<12))>>4`.
+
 `trigger` is the `etrig_t` enum from wrEvent.h (in wrLib).
+
 Only the second `dirty` flag is meaningful. `1` means the page data should be valid, `0` means the page is blank.
 
 ### sdfs_ENDER
