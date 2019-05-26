@@ -147,7 +147,7 @@ typedef struct{ // imaginary!
 
 `trigger` is the `etrig_t` enum from wrEvent.h (in wrLib).
 
-Only the second `dirty` flag is meaningful. `1` means the page data should be valid, `0` means the page is blank.
+Only the second `dirty` flag is meaningful. `1` means the page data should be valid, `0` means the page is blank. Check it with equivalent of `(page.cv[1].dirty == 1)`.
 
 ### sdfs_ENDER
 ```
