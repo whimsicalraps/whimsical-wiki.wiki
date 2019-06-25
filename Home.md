@@ -19,7 +19,7 @@ Lots of info in the [FAQ](https://www.whimsicalraps.com/pages/support-faq) as we
 # Mangrove
 
 * [User Manual](https://cdn.shopify.com/s/files/1/0714/9931/files/MANGROVE-Manual-large-outlines.pdf?11442142640054493619)
-* Technical Map: [web](https://github.com/whimsicalraps/Mannequins-Technical-Maps/blob/master/mangrove/mangrove.pdf) / [pdf](https://github.com/whimsicalraps/Mannequins-Technical-Maps/blob/master/mangrove/mangrove.md)
+* Technical Map: [web](https://github.com/whimsicalraps/Mannequins-Technical-Maps/blob/master/mangrove/mangrove.md) / [pdf](https://github.com/whimsicalraps/Mannequins-Technical-Maps/blob/master/mangrove/mangrove.pdf)
 * [Calibration Guide](https://www.whimsicalraps.com/pages/oscillator-calibration)
 * [Fuse Replacement Guide](https://www.whimsicalraps.com/pages/fuse-replacement-guide)
 * Panel: [ai](https://github.com/whimsicalraps/MannequinsPanels/mangrove.ai) / [pdf](https://github.com/whimsicalraps/MannequinsPanels/mangrove.ai)
