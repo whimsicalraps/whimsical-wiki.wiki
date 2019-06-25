@@ -1,4 +1,4 @@
-The Whimsical Whiki!
+The Whimsical Wiki!
 
 Lots of info in the [FAQ](https://www.whimsicalraps.com/pages/support-faq) as well!
 
