@@ -2,31 +2,38 @@
 # Cold Mac
 
 * [User Manual](https://cdn.shopify.com/s/files/1/0714/9931/files/COLDMAC-Manual-2017-web.pdf?16071618184812807212)
-* Panel: [ai](https://github.com/whimsicalraps/MannequinsPanels/coldmac.ai) / [pdf](https://github.com/whimsicalraps/MannequinsPanels/coldmac.ai)
+* [Panel .ai](https://github.com/whimsicalraps/MannequinsPanels/coldmac.ai)
+* [Panel .pdf](https://github.com/whimsicalraps/MannequinsPanels/coldmac.ai)
 
 # Just Friends
 
-* User Manual: [v1 (silver clouds)](https://cdn.shopify.com/s/files/1/0714/9931/files/JF-Manual-web.pdf?167983483666321586) / [v2 (gold clouds)](https://cdn.shopify.com/s/files/1/0714/9931/files/JFv2-Manual-6x17-web.pdf?2566041409757484863)
-* Technical Map: [web](https://github.com/whimsicalraps/Mannequins-Technical-Maps/blob/master/just-friends/just-friends.md) / [pdf](https://github.com/whimsicalraps/Mannequins-Technical-Maps/blob/master/just-friends/just-friends.pdf)
+* [User Manual v1 (silver clouds)](https://cdn.shopify.com/s/files/1/0714/9931/files/JF-Manual-web.pdf?167983483666321586)
+* [User Manual v2 (gold clouds)](https://cdn.shopify.com/s/files/1/0714/9931/files/JFv2-Manual-6x17-web.pdf?2566041409757484863)
+* [Technical Map Web](https://github.com/whimsicalraps/Mannequins-Technical-Maps/blob/master/just-friends/just-friends.md)
+* [Technical Map PDF](https://github.com/whimsicalraps/Mannequins-Technical-Maps/blob/master/just-friends/just-friends.pdf)
 * [Just Type](https://www.whimsicalraps.com/pages/just-type)
 * [Latest Firmware](https://www.whimsicalraps.com/pages/jf-latest-version)
 * [Firmware Update Procedure](https://www.whimsicalraps.com/pages/jf-firmware-update)
-* Panel: [ai](https://github.com/whimsicalraps/MannequinsPanels/justfriends.ai) / [pdf](https://github.com/whimsicalraps/MannequinsPanels/justfriends.ai)
+* [Panel .ai](https://github.com/whimsicalraps/MannequinsPanels/justfriends.ai)
+* [Panel .pdf](https://github.com/whimsicalraps/MannequinsPanels/justfriends.ai)
 
 # Mangrove
 
 * [User Manual](https://cdn.shopify.com/s/files/1/0714/9931/files/MANGROVE-Manual-large-outlines.pdf?11442142640054493619)
-* Technical Map: [web](https://github.com/whimsicalraps/Mannequins-Technical-Maps/blob/master/mangrove/mangrove.md) / [pdf](https://github.com/whimsicalraps/Mannequins-Technical-Maps/blob/master/mangrove/mangrove.pdf)
+* [Technical Map Web](https://github.com/whimsicalraps/Mannequins-Technical-Maps/blob/master/mangrove/mangrove.md)
+* [Technical Map PDF](https://github.com/whimsicalraps/Mannequins-Technical-Maps/blob/master/mangrove/mangrove.pdf)
 * [Calibration Guide](https://www.whimsicalraps.com/pages/oscillator-calibration)
 * [Fuse Replacement Guide](https://www.whimsicalraps.com/pages/fuse-replacement-guide)
-* Panel: [ai](https://github.com/whimsicalraps/MannequinsPanels/mangrove.ai) / [pdf](https://github.com/whimsicalraps/MannequinsPanels/mangrove.ai)
+* [Panel .ai](https://github.com/whimsicalraps/MannequinsPanels/mangrove.ai)
+* [Panel .pdf](https://github.com/whimsicalraps/MannequinsPanels/mangrove.ai)
 
 # Three Sisters
 
 * [User Manual](https://cdn.shopify.com/s/files/1/0714/9931/files/SISTERS-Manual-large2-outline.pdf?379176802651953619)
 * [Calibration Guide](https://www.whimsicalraps.com/pages/oscillator-calibration)
 * [Fuse Replacement Guide](https://www.whimsicalraps.com/pages/fuse-replacement-guide)
-* Panel: [ai](https://github.com/whimsicalraps/MannequinsPanels/threesisters.ai) / [pdf](https://github.com/whimsicalraps/MannequinsPanels/threesisters.ai)
+* [Panel .ai](https://github.com/whimsicalraps/MannequinsPanels/threesisters.ai)
+* [Panel .pdf](https://github.com/whimsicalraps/MannequinsPanels/threesisters.ai)
 
 # W/
 
@@ -35,14 +42,15 @@
 * [W/ Type](https://www.whimsicalraps.com/pages/w-type)
 * [Latest Firmware](https://www.whimsicalraps.com/pages/w-latest-version)
 * [Firmware Update Procedure](https://www.whimsicalraps.com/pages/w-firmware-update)
-* [Making/Resetting an SD Card Image](https://github.com/whimsicalraps/whimsical-wiki/wiki/Making-a-W--SD-Card-Image)
+* [SD Card Image](https://github.com/whimsicalraps/whimsical-wiki/wiki/Making-a-W--SD-Card-Image)
 * [Tape Data Structure](https://github.com/whimsicalraps/whimsical-wiki/wiki/W--tape-data-structure)
-* Panel: [ai](https://github.com/whimsicalraps/MannequinsPanels/wslash.ai) / [pdf](https://github.com/whimsicalraps/MannequinsPanels/wslash.ai)
+* [Panel .ai](https://github.com/whimsicalraps/MannequinsPanels/wslash.ai)
+* [Panel .pdf](https://github.com/whimsicalraps/MannequinsPanels/wslash.ai)
 
 # Libraries
 
-* [wrDSP](https://github.com/whimsicalraps/wrDsp): Signal processing lib. Vectorized versions. CLI hooks for fn_ptr_graph
-* [wrLib](https://github.com/whimsicalraps/wrLib): Musically inclined C library optimized for memory-limited systems
-* [Mannequins Panels](https://github.com/whimsicalraps/MannequinsPanels): Sources for the Mannequins Eurorack module panels
-* [Mannequins Technical Maps](https://github.com/whimsicalraps/Mannequins-Technical-Maps): Technical Maps for the Mannequins Modules
+* [wrDSP](https://github.com/whimsicalraps/wrDsp)
+* [wrLib](https://github.com/whimsicalraps/wrLib)
+* [Mannequins Panels](https://github.com/whimsicalraps/MannequinsPanels)
+* [Mannequins Technical Maps](https://github.com/whimsicalraps/Mannequins-Technical-Maps)
 * [More...](https://github.com/whimsicalraps)
