@@ -1,3 +1,4 @@
+### [FAQ](https://www.whimsicalraps.com/pages/support-faq)
 
 # Cold Mac
 
