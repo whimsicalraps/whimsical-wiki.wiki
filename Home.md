@@ -49,7 +49,7 @@ Lots of info in the [FAQ](https://www.whimsicalraps.com/pages/support-faq) as we
 
 # Libraries
 
-* [wrDSP](https://github.com/whimsicalraps/wrDsp): Signal processing lib. Vectorized versions. CLI hooks for fn_ptr_graph
+* [wrDsp](https://github.com/whimsicalraps/wrDsp): Signal processing lib. Vectorized versions. CLI hooks for fn_ptr_graph
 * [wrLib](https://github.com/whimsicalraps/wrLib): Musically inclined C library optimized for memory-limited systems
 * [Mannequins Panels](https://github.com/whimsicalraps/MannequinsPanels): Sources for the Mannequins Eurorack module panels
 * [Mannequins Technical Maps](https://github.com/whimsicalraps/Mannequins-Technical-Maps): Technical Maps for the Mannequins Modules
