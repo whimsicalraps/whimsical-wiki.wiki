@@ -5,6 +5,7 @@ Lots of info in the [FAQ](https://www.whimsicalraps.com/pages/support-faq) as we
 # Cold Mac
 
 * [User Manual](https://cdn.shopify.com/s/files/1/0714/9931/files/COLDMAC-Manual-2017-web.pdf?16071618184812807212)
+* Technical Map: [web](https://github.com/whimsicalraps/Mannequins-Technical-Maps/blob/master/cold-mac/cold-mac-web.md) / [pdf](https://github.com/whimsicalraps/Mannequins-Technical-Maps/blob/master/cold-mac/cold-mac.pdf)
 * Panel: [ai](https://github.com/whimsicalraps/MannequinsPanels/blob/master/ColdMac.ai) / [pdf](https://github.com/whimsicalraps/MannequinsPanels/blob/master/ColdMac.pdf)
 
 # Just Friends
@@ -41,6 +42,10 @@ Lots of info in the [FAQ](https://www.whimsicalraps.com/pages/support-faq) as we
 * [Making/Resetting an SD Card Image](https://github.com/whimsicalraps/whimsical-wiki/wiki/Making-a-W--SD-Card-Image)
 * [Tape Data Structure](https://github.com/whimsicalraps/whimsical-wiki/wiki/W--tape-data-structure)
 * Panel: [ai](https://github.com/whimsicalraps/MannequinsPanels/blob/master/Wslash.ai) / [pdf](https://github.com/whimsicalraps/MannequinsPanels/blob/master/Wslash.pdf)
+
+# RIP
+
+* [DIY Project Repo](https://github.com/whimsicalraps/RIP_DIY)
 
 # Libraries
 
