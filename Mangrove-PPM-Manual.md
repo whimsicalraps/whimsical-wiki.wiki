@@ -23,8 +23,8 @@ This new redesign of Mangrove has seen a full rework of the module around a numb
 * FORMANT cv jack is approximately volt-per-octave (about twice as sensitive as original).
 
 ### Power draw:
-+66mA (@+12V)
--59mA (@-12V)
+* +66mA (@+12V)
+* -59mA (@-12V)
 
 ## PPM
 
