@@ -1,7 +1,6 @@
 ## Quick start
 To have Mangrove work like the classic design (ie no PPM), set PPM's switch up to 'impulse' mode, and remove any cables attached. You'll want to refer to the original Mangrove documentation to learn the basics of the module.
 
-
 # MANGROVE + PPM
 
 This new redesign of Mangrove has seen a full rework of the module around a number of new integrated circuits. While most behaviour stays the same, there are some notable differences:
@@ -22,6 +21,10 @@ This new redesign of Mangrove has seen a full rework of the module around a numb
 * AIR waveshaper is a new design with a slight wavefold at the extremes for extra harmonics
 * AIR cv & panel control are more logarithmic, giving finer control of waveshape above 12:00.
 * FORMANT cv jack is approximately volt-per-octave (about twice as sensitive as original).
+
+### Power draw:
++66mA (@+12V)
+-59mA (@-12V)
 
 ## PPM
 
