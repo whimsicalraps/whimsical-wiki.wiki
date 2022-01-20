@@ -2,6 +2,10 @@ The Whimsical Wiki!
 
 Lots of info in the [FAQ](https://www.whimsicalraps.com/pages/support-faq) as well!
 
+# Service
+
+* [Replacement part numbers & sources, plus a few common symptoms & solutions.](https://github.com/whimsicalraps/whimsical-wiki/wiki/Service-Details)
+
 # Cold Mac
 
 * [User Manual](https://cdn.shopify.com/s/files/1/0714/9931/files/COLDMAC-Manual-2017-web.pdf?16071618184812807212)
