@@ -67,6 +67,6 @@ Remedy: TODO I don't fully remember. I think it could be another jack that pierc
 ### Mangrove
 
 **Symptom: The oscillator frequency (or formant setting) seems to drift around, and randomly jumps a few semitones**
-Cause: The FINE potentiometer has gone bad (or FORMANT knob), likely caused by the grease seizing up.
+Cause: The FINE or PITCH potentiometers have gone bad (or FORMANT knob if SQUARE out is stable), likely caused by the grease seizing up.
 Remedy1: Turn all knobs back and forth through their rotation 20 to 30 times. This will help squeeze the lubricant flat
 Remedy2: If the first approach doesn't work, you'll need to replace the potentiometers. See above.
