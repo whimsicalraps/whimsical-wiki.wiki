@@ -6,8 +6,7 @@ Parts numbers & some ordering sources for replacement parts. The most common iss
 _Used on: Mangrove, Three Sisters, Cold Mac, Just Friends._
 Linear 10k (B10K) with D-shaft
 
-US: [Mouser](
-https://www.mouser.com/ProductDetail/Alpha-Taiwan/RD901F-40-15R1-B10K-00DL1?qs=%2Fha2pyFaduggnhxlWHlpNBXohwCQ8cHzLGWzk%2FN%2FFjbG4U5VyHlZ300jWZCiFWmT&utm_source=octopart&utm_medium=aggregator&utm_campaign=311-1940F-15R1-B10K&utm_content=Alpha%20(Taiwan))
+US: [Mouser](https://www.mouser.com/ProductDetail/Alpha-Taiwan/RD901F-40-15F-B10K-00DL1?qs=1mbolxNpo8eEwO1hUJUOSQ%3D%3D)
 UK / EU: [Thonk](https://www.thonk.co.uk/shop/alpha-9mm-pots-dshaft/) (You'll need the B10K version)
 
 ## W/ Spare Parts
