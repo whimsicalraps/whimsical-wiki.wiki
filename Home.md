@@ -20,6 +20,7 @@ Lots of info in the [FAQ](https://www.whimsicalraps.com/pages/support-faq) as we
 * [Latest Firmware](https://www.whimsicalraps.com/pages/jf-latest-version)
 * [Firmware Update Procedure](https://www.whimsicalraps.com/pages/jf-firmware-update)
 * Panel: [ai](https://github.com/whimsicalraps/MannequinsPanels/blob/master/JustFriends.ai) / [pdf](https://github.com/whimsicalraps/MannequinsPanels/blob/master/JustFriends.pdf)
+* [v1 (silver clouds) Run Jack upgrade](https://github.com/whimsicalraps/whimsical-wiki/wiki/RunJackUpgrade)
 
 # Mangrove
 
