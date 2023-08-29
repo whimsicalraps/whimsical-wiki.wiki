@@ -29,6 +29,7 @@ Lots of info in the [FAQ](https://www.whimsicalraps.com/pages/support-faq) as we
 * [Calibration Guide](https://www.whimsicalraps.com/pages/oscillator-calibration)
 * [Fuse Replacement Guide](https://www.whimsicalraps.com/pages/fuse-replacement-guide)
 * Panel: [ai](https://github.com/whimsicalraps/MannequinsPanels/blob/master/Mangrove.ai) / [pdf](https://github.com/whimsicalraps/MannequinsPanels/blob/master/Mangrove.pdf)
+* [Mangrove+PPM (tangerine)](https://github.com/whimsicalraps/whimsical-wiki/wiki/MangrovePPM-Tangerine-Startup)
 
 # Three Sisters
 
