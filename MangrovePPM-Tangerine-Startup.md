@@ -16,6 +16,10 @@ And here is an indication of the board after the modification is performed. All 
 
 You'll need a standard pinout NPN transistor (any classic part should be fine. We use BC847 or BC849) and 2x 20k resistors. 0603 resistors are what we use, but 0805 or 1206 parts may make the soldering substantially easier.
 
-Below are some images showing the soldered connections. This modification is not for the faint-of-heart, but if you have issues in the process we're happy to help get the module working again properly. Send us an email to service@whimsicalraps.coma
+Below are some images showing the soldered connections.
+
+IMPORTANT: once you've got the soldered parts in the right place & have tested the module, we highly recommend fixing the parts to the board with some hot-glue. This is particularly important for the transistor & resistors as they are only connected to the PCB by one leg of the transistor tacked to a diode. We also hot-glue the other ends of the wire-wrap too to make things extra stable.
+
+This modification is not for the faint-of-heart, but if you have issues in the process we're happy to help get the module working again properly. Send us an email to service@whimsicalraps.coma
 
 TODO add board pics
