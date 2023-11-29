@@ -18,9 +18,7 @@ Yes, we can do this upgrade for you. The price (as of 2023) is $35USD (USA) or $
 
 If you have some soldering skills & good amount of patience, you can do this yourself:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/JnCPCNFpEO0?si=dQv-0Ah2iYyVKuN7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-
-Watch a casual walkthrough of the process in this video: https://vimeo.com/manage/videos/200744581
+[![RUN jack upgrade on YT](http://img.youtube.com/vi/JnCPCNFpEO0/0.jpg)](http://www.youtube.com/watch?v=JnCPCNFpEO0 "Circuits w/ Trent: RUN Jack Modification")
 
 You will also need to make your own modified jack to insert (the video doesn't cover this step). This is the hardest part and can be a little frustrating getting the resistor soldered securely into the jack. Be patient, and prepared to start again with a new jack or resistor if things go awry. Here's a few helpful pictures to guide you through the process:
 
