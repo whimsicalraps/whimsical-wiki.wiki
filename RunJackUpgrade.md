@@ -16,7 +16,7 @@ Yes, we can do this upgrade for you. The price (as of 2023) is $35USD (USA) or $
 
 ## Can I upgrade it myself?
 
-If you have some soldering skills & good amount of patience, you can do this yourself:
+If you have some soldering skills & good amount of patience, you can do this yourself: Click the below image to watch a walkthrough on youtube.
 
 [![RUN jack upgrade on YT](http://img.youtube.com/vi/JnCPCNFpEO0/0.jpg)](http://www.youtube.com/watch?v=JnCPCNFpEO0 "Circuits w/ Trent: RUN Jack Modification")
 
