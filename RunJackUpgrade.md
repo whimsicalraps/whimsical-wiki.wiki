@@ -20,6 +20,8 @@ If you have some soldering skills & good amount of patience, you can do this you
 
 [![RUN jack upgrade on YT](http://img.youtube.com/vi/JnCPCNFpEO0/0.jpg)](http://www.youtube.com/watch?v=JnCPCNFpEO0 "Circuits w/ Trent: RUN Jack Modification")
 
+For those that prefer text & pictures, follow along below:
+
 You will also need to make your own modified jack to insert (the video doesn't cover this step). This is the hardest part and can be a little frustrating getting the resistor soldered securely into the jack. Be patient, and prepared to start again with a new jack or resistor if things go awry. Here's a few helpful pictures to guide you through the process:
 
 You'll need a replacement jack and an 8.2k (anything from 5k-10k is ok) resitor. Make sure the resistor has a very small body -- either a 1/8W or 1/16W power rating should be small enough. The jack is often referred to as a PJ301BM though naming differs depending on supplier -- it has a metal body & should visually match the other jacks on JF.
