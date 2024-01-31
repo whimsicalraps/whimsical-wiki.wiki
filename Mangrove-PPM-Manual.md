@@ -134,8 +134,3 @@ To change them, you’ll need a tiny flat-head screw driver & a reliable voltage
 The Impulse generator volt-per-octave is calibrated in constant-wave mode with the V8 signal attached to PITCH. This is ideal for classic Mangrove usage as it ensures the best consistency of waveform & pitch-division across the frequency range. If however you are primarily using PPM in cycle mode (ie the oscillators are independent), you may want to recalibrate the impulse generator with V8 attached to the FORMANT input jack instead. This will mean you can sequence the impulse generator just as accurately as the core. The difference here is subtle as the tracking is pretty similar between the two inputs (it may even be identical on your unit).
 
 The Barrel linearity trim sets the compromise of pitch-droop when in cycle mode & modulating the BARREL control. The factory setting tries to give a relatively static pitch in the middle half of the knobs range. You can try other settings, but you’re on your own here & should expect some dramatic pitch artifacts!
-
-### Errata (Weirdness that might be / seem wrong)
-1. When starting the case in cycle mode, the impulse oscillator may fail to start. To fix it, switch mode to sync or impulse and back.
-2. In cycle mode, BARREL will affect the pitch of the oscillator, especially at the extremes. This is a limitation of the circuit & is trimmed to the best balance possible. Modulating BARREL will thus create a vibrato effect.
-3. When sweeping FORMANT to the highest settings, there can be some glitching that occurs depending on the frequency.
