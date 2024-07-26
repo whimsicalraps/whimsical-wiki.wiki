@@ -2,24 +2,24 @@
 
 This 2023 redesign of Mangrove brought a full rework of the module around a number of new integrated circuits. While most behaviour stays the same, there are some notable differences.
 
-### Quality of Life improvements:
+### Quality of Life improvements
 * Better temperature stability (should be stable within 5 minutes)
 * Better volt-per-octave tracking (~7 musical octaves)
 * Impulse oscillator is volt-per-octave calibrated re: PITCH input for stable FM sounds.
 * AIR gate has stronger attenuation when turned to the minimum.
 
-### New / extended features:
+### New / extended features
 * FM is now through-zero for better pitch-stability, and more clangorous tones
 * FM INDEX operates in 4-quadrants. This means that 0V is no modulation, +5V is full modulation, -5V is full modulation with the input inverted.
 * SYNC is now hard-sync in the core oscillator, for more dramatic effects.
 * Sub-harmonics are now far more stable.
 
-### Other changes:
+### Other changes
 * AIR waveshaper is a new design with a slight wavefold at the extremes for extra harmonics
 * AIR cv & panel control are more logarithmic, giving finer control of waveshape above 12:00.
 * FORMANT cv jack is approximately volt-per-octave (about twice as sensitive as original).
 
-### Power draw:
+### Power draw
 * +66mA (@+12V)
 * -59mA (@-12V)
 
@@ -72,7 +72,7 @@ As you go through the following experiments:
 > * select constant wave
 > * monitor FORMANT and a core output, either as a stereo pair or merged to mono
 > * set FORMANT to around 1:00 to get 1:1 pitch relationship between PITCH's position and FORMANT's position.
-> ## * patch a sequencer into v/8 and use BARREL to add timbral color between the two oscillators
+> * patch a sequencer into v/8 and use BARREL to add timbral color between the two oscillators
 
 ### mode switch & TRIGGER
 
