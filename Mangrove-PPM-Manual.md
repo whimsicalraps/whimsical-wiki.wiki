@@ -116,46 +116,48 @@ PPM is a new idea & while we’ve explored a lot of fun patches in-house, every 
 
 Here’s a few ideas that we've tried, or been meaning to explore:
 
-Inverted Sync Waveshaping
+**Inverted Sync Waveshaping**
 * Select cycle
 * Select constant wave
 * Patch FORMANT (or HOLLOW) to SYNC
 Now the core oscillator will be hard-synced from the impulse generator. The benefit is that turning PITCH or sequencing with CV will track both oscillators precisely, allowing sync to define a new timbre, rather than the traditional harmonics sweep.
 
-Classic Through-Zero FM
+**Classic Through-Zero FM**
 * Select cycle
 * Select constant wave
 * Patch FORMANT to FM INPUT
 Now you have a 2-operator FM patch where the frequency of both oscillators is set by PITCH (for easy sequencing with v8), and the FM-ratio is set by FORMANT. You can use the AIR control as a non-linear amount control, or patch a signal into FM INDEX for more precise indexing.
 
-Synced Through-Zero FM
+**Synced Through-Zero FM**
 * Start with the Classic Through-Zero FM patch
 * select sync
 This is a subtle variation where the impulse generator is soft-synchronized by the output of the core oscillator (under FM). The result is more tightly related FM ratios for musical results. You will find some interesting pitch/timbre-locking as you sweep the FORMANT control to different ratios.
 
-Pulsed Through-Zero
+**Pulsed Through-Zero**
 * Start with the Classic Through-Zero FM patch
 * Patch HOLLOW to FM INDEX
 Now the FM intensity will be pulsed at audio-rate, leading to more harmonically-related spectral content. Many variations of this patch can be attempted. Try flipping FORMANT & HOLLOW outputs for a more aggressive tone.
 
-Digital Growl Crossfader
+**Digital Growl Crossfader**
 * Select sync
 * Select constant formant
 * Patch FORMANT and PITCH with the same v/8 sequence
+
 With BARREL higher than noon / noon-thirty, FORMANT coats the core oscillator with greasy digital-style timbre. As BARREL moves CCW, FORMANT controls the base pitch of the now-audible impulse oscillator. Many many spots of discontinuity reside across FORMANT.
 
-Two Flavors
+**Two Flavors**
 * Select cycle
 * Select constant wave
 * Patch PWM into BARREL
+
 With BARREL at noon, FORMANT brings out two flavors of Mangrove -- CW unleashes jagged-edged harmonics, while CCW divides pitch down in a familiar way. Things get interesting when changing BARREL's position to anywhere between 10:00 and 2:00. If FORMANT is CCW, moving BARREL within the 10-2 zone shifts the edge of discontinuity between pitches while gently tousling timbre. If FORMANT is CW, moving BARREL within the 10-2 zone adds barely-audible remnants of pitch divisions and highlights upper harmonics.
 
-Hollowed Zones (Requires Three Sisters (or 2 filters) + Cold Mac)
+**Hollowed Zones** (Requires Three Sisters (or 2 filters) + Cold Mac)
 * Send PPM.HOLLOW to CM.OR1.
 * Send CM.OR & CM.AND outs to TS.LOW & TS.HIGH
 Due to the symmetrical pulses of HOLLOW, you can push the signal between the LOW/HIGH filters by modulating BARREL.
 
-Bunyip (Requires another Mangrove [without PPM])
+**Bunyip** (Requires another Mangrove [without PPM])
 * Select impulse
 * Select constant formant
 * Send external Mangrove’s SQUARE output to PPM.TRIGGER
