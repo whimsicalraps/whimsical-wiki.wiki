@@ -23,6 +23,16 @@ This 2023 redesign of Mangrove brought a full rework of the module around a numb
 * +66mA (@+12V)
 * -59mA (@-12V)
 
+## Notable differences
+
+If you have access to both an original Mangrove and the new revision, you may notice some immediate differences when attempting to apply the same muscle memory. The 2023 changes, which improve stability and open up new signal routing, necessitate approaching Mangrove v2 as a new instrument rather than a re-release. While we hope this helps encourage new exploration and play, here are a few key differences which can help make acclimating easier:
+
+1. When AIR is at the max, the waveform becomes very squared, and sometimes squished “beyond” square. The effect can be similar to a PWM control where it can go to 100% and the sound suddenly cuts out. When exploring Mangrove v2, the easiest way to hear the formant/barrel interaction is to set AIR between 12:00 and 2:00 (the wave-shaping starts around noon, below which is just volume).
+
+2. The way Mangrove v2's impulse oscillator syncs is different from the original. It can get into much sharper territory, but perhaps you prefer the rounder effect of the original? One simple self-patch that gets Mangrove v2 closer to the original is patching PPM's PWM output into BARREL input (optionally through an attenuator). This gets closer to the original’s navigation between pitch divisions when BARREL is closer to noon.
+
+3. Mangrove v2's FORMANT control is more sensitive than the original, so it has a similar range to the FREQ knob when in **Cycle** mode. The core & impulse sections should roughly align at when FREQ is at 12:00 and FORMANT closer to 1:00. Also, keep the “constant” switch in mind! When in “constant wave” you’ll have 1:1 pitch at 12:00-1:00 on the FORMANT knob. When in “constant formant”, the knobs track very similarly to each other, so turn the knobs to the same angle if you want 1:1 ratio. Note that this is substantially different to the original, where 1:1 happened with FORMANT around 10:00. This sacrifices a little bit of the harshest high-formant sounds (though you can still get there with CV), but gives more control over the pitch division series.
+
 ## Quick start
 To have Mangrove work like the classic design (ie no PPM), set PPM's switch up to 'impulse' mode, and remove any cables attached. You'll want to refer to the original Mangrove documentation to learn the basics of the module.
 
@@ -56,7 +66,13 @@ As you go through the following experiments:
 
 **Sync**: This mode starts the impulse oscillator cycling, while still triggering from the core oscillator. The effect is that of “soft sync” as seen on other oscillators. The core (thus PITCH) is the sync source, while FORMANT sets the base pitch. Use this mode for digital-style chirps and rippling timbre. Try sending v/8 to both FORMANT and PITCH.
 
-**Cycle**: Here the impulse cycles like a regular oscillator, and the core oscillator is ignored. Now the module can be seen as two independent oscillators, with FORMANT controlling the base pitch. If Mangrove is in *constant wave*, the impulse oscillator be sequenced via v/8 PITCH. If Mangrove is in *constant formant*, the oscillator can be sequenced via FORMANT.
+**Cycle**: Here the impulse cycles like a regular oscillator, and the core oscillator is ignored. Now the module can be seen as two independent oscillators, with FORMANT controlling the base pitch. If Mangrove is in *constant wave*, the impulse oscillator can be sequenced via v/8 PITCH. If Mangrove is in *constant formant*, the oscillator can be sequenced via FORMANT.
+
+> Take advantage of **Cycle** mode with this patch:
+> * select constant wave
+> * monitor FORMANT and a core output, either as a stereo pair or merged to mono
+> * set FORMANT to around 1:00 to get 1:1 pitch relationship between PITCH's position and FORMANT's position.
+> ## * patch a sequencer into v/8 and use BARREL to add timbral color between the two oscillators
 
 ### mode switch & TRIGGER
 
@@ -96,9 +112,9 @@ Try using HOLLOW as:
 
 ### Uncharted Waters
 
-PPM is a new idea & while we’ve explored a lot of fun patches in house, every time I sit with the module I find myself down a whole new rabbit hole. Sometimes I think I’ve been somewhere before, but things sounds totally different, likely owing to some subtle difference in knob position. There is a huge well of untapped potential here.
+PPM is a new idea & while we’ve explored a lot of fun patches in-house, every time we sit with the module we find ourselves down a whole new rabbit hole. When we think we've been somewhere before, things sounds totally different; likely owing to some subtle difference in knob position. There is a huge well of untapped potential here!
 
-Here’s a few ideas that I’ve tried, or been meaning to explore:
+Here’s a few ideas that we've tried, or been meaning to explore:
 
 Inverted Sync Waveshaping
 * Select cycle
@@ -128,6 +144,12 @@ Digital Growl Crossfader
 * Patch FORMANT and PITCH with the same v/8 sequence
 With BARREL higher than noon / noon-thirty, FORMANT coats the core oscillator with greasy digital-style timbre. As BARREL moves CCW, FORMANT controls the base pitch of the now-audible impulse oscillator. Many many spots of discontinuity reside across FORMANT.
 
+Two Flavors
+* Select cycle
+* Select constant wave
+* Patch PWM into BARREL
+With BARREL at noon, FORMANT brings out two flavors of Mangrove -- CW unleashes jagged-edged harmonics, while CCW divides pitch down in a familiar way. Things get interesting when changing BARREL's position to anywhere between 10:00 and 2:00. If FORMANT is CCW, moving BARREL within the 10-2 zone shifts the edge of discontinuity between pitches while gently tousling timbre. If FORMANT is CW, moving BARREL within the 10-2 zone adds barely-audible remnants of pitch divisions and highlights upper harmonics.
+
 Hollowed Zones (Requires Three Sisters (or 2 filters) + Cold Mac)
 * Send PPM.HOLLOW to CM.OR1.
 * Send CM.OR & CM.AND outs to TS.LOW & TS.HIGH
@@ -147,6 +169,8 @@ These are only a few quick ideas, but hopefully paint a picture of how incredibl
 And don’t forget that Mangrove is a great oscillator in its own right! Plenty to be explored with just the original module, and no need to get lost in the spaghetti all the time.
 
 ### Connections & Calibration
+
+*Be sure to read through the [oscillator calibration notes](https://www.whimsicalraps.com/pages/oscillator-calibration) on our website*
 
 If you want to disconnect PPM at any point, you just slide it off the side, keeping the panels parallel as you do so. Then you’ll need to move the two yellow jumpers where PPM detached from.
 
