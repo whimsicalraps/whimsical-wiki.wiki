@@ -12,8 +12,8 @@ UK / EU: [Thonk](https://www.thonk.co.uk/shop/alpha-9mm-pots-dshaft/) (You'll ne
 Knobs are Sifam/Selco, widely available through different suppliers (eg. [Thonk](https://www.thonk.co.uk/shop/intellijel-black-knobs/)). Though we use a few size and color variants for different controls, all include a line and are 'regular', meaning the line is on the curved side of the D.
 
 * Grey Small Skirt D: _eg. Mangrove's AIR & FINE, FM on Three Sisters and Just Friends, Silhouette's modulator_
-* Black Small Skirt D: eg. Mangrove's BARREL, SPAN on Three Sisters, etc.
-* Black X-Large D: eg. Mangrove's PITCH, FREQ on Three Sisters, TIME on Just Friends, Silhouette's SPOT
+* Black Small Skirt D: _eg. Mangrove's BARREL, SPAN on Three Sisters, etc._
+* Black X-Large D: _eg. Mangrove's PITCH, FREQ on Three Sisters, TIME on Just Friends, Silhouette's SPOT_
 
 _Let us know if you find any local suppliers so we can add them to this list!_
 
