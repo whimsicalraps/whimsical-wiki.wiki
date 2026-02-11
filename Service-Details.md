@@ -9,7 +9,13 @@ Linear 10k (B10K) with D-shaft
 US: [Mouser](https://www.mouser.com/ProductDetail/Alpha-Taiwan/RD901F-40-15F-B10K-00DL1?qs=1mbolxNpo8eEwO1hUJUOSQ%3D%3D)
 UK / EU: [Thonk](https://www.thonk.co.uk/shop/alpha-9mm-pots-dshaft/) (You'll need the B10K version)
 
-Let me know if you find a local supplier so I can add it to this list!
+Knobs are Sifam/Selco, widely available through different suppliers (eg. [Thonk](https://www.thonk.co.uk/shop/intellijel-black-knobs/)). Though we use a few size and color variants for different controls, all include a line and are 'regular', meaning the line is on the curved side of the D.
+
+* Grey Small Skirt D: _eg. Mangrove's AIR & FINE, FM on Three Sisters and Just Friends, Silhouette's modulator_
+* Black Small Skirt D: eg. Mangrove's BARREL, SPAN on Three Sisters, etc.
+* Black X-Large D: eg. Mangrove's PITCH, FREQ on Three Sisters, TIME on Just Friends, Silhouette's SPOT
+
+_Let us know if you find any local suppliers so we can add them to this list!_
 
 Steps for repair:
 1. Remove the backboard PCB
